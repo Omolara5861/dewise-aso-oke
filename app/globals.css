@@ -16,7 +16,9 @@
         cursor: pointer;
     }
 }
-
+body {
+    background: #F8F8F8;
+}
 .no-scrollbar::-webkit-scrollbar {
     display: none;
 }
