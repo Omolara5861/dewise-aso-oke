@@ -1,3 +1,5 @@
+// Button.jsx
+
 "use client";
 
 import clsx from "clsx";
@@ -9,7 +11,7 @@ export default function Button({
   variant = "primary", // 'primary', 'secondary', 'outlined', 'gray', 'brand'
   shape = "pill", // 'pill' or 'rounded'
   className = "",
-  icon = null, // pass icon component
+  icon = null,
 }) {
   const baseStyles =
     "text-base font-medium text-center transition-opacity w-full sm:w-auto inline-flex items-center justify-center";
@@ -29,7 +31,7 @@ export default function Button({
       "h-[54px] px-5 py-[15px] border border-[#000921] bg-transparent text-[#000921]",
     gray: "h-[54px] px-5 py-[15px] bg-[#E7E7E7] text-[#000921]",
     brand:
-      "h-[54px] pt-4 pb-4 pr-[91px] pl-[10px] border border-[#DEDEDE] bg-white text-[#000921]",
+      "h-[58px] px-6 border border-[#D5D5D5] justify-start !text-left bg-white text-[#000921] text-[16px] font-normal",
   };
 
   const disabledStyles = disabled

@@ -14,6 +14,7 @@ export default function FormFields({
   onChange,
   onBlur,
   error = "",
+  size,
   touched = false,
   disabled = false,
   placeholder = "",
@@ -56,7 +57,7 @@ export default function FormFields({
   };
 
   return (
-    <div className="w-full space-y-1">
+    <div className={size}>
       {!isCheckbox && label && (
         <label htmlFor={name} className="block text-sm text-gray-700">
           {label}
@@ -78,10 +79,6 @@ export default function FormFields({
                 </option>
               ))}
             </select>
-            <ChevronDown
-              size={18}
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-600 pointer-events-none"
-            />
           </div>
         ) : isCheckbox ? (
           <label className="inline-flex items-center gap-2 cursor-pointer">
