@@ -32,7 +32,7 @@ export default function Header({ user, cartCount = 0 }) {
   return (
     <header className="w-full bg-white sticky top-0 z-50 shadow-sm">
       {/* Top Bar */}
-      <div className="hidden sm:flex justify-between items-center px-4 py-3 bg-[#000921] text-white text-sm">
+      <div className="hidden lg:flex justify-between items-center px-4 py-3 bg-[#000921] text-white text-sm">
         <div className="flex items-center gap-5">
           <div className="flex items-center gap-2">
             <Image
@@ -76,7 +76,7 @@ export default function Header({ user, cartCount = 0 }) {
         {/* Logo & Mobile Toggle */}
         <div className="flex items-center gap-3">
           <button
-            className="sm:hidden p-2 text-gray-700"
+            className="lg:hidden p-2 text-gray-700"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           >
             {mobileMenuOpen ? <XIcon size={20} /> : <MenuIcon size={20} />}
@@ -92,7 +92,7 @@ export default function Header({ user, cartCount = 0 }) {
         </div>
 
         {/* Category button + search */}
-        <div className="hidden sm:flex items-center flex-1 justify-center gap-4">
+        <div className="hidden lg:flex items-center flex-1 justify-center gap-4">
           {/* Category dropdown trigger */}
           <div className="relative" ref={dropdownRef}>
             <button

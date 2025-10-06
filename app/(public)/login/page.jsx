@@ -7,20 +7,19 @@ import FormFields from "@/components/FormFields"; // assumed reusable input
 
 export default function SignInPage() {
   return (
-    <div className="min-h-screen grid grid-cols-1 md:grid-cols-2">
+    <div className="min-h-screen flex">
       {/* Left side illustration */}
-      <div className="hidden md:block bg-[#002366] relative">
+      <div className="hidden md:block relative w-5/12">
         <Image
-          src="/assets/kid_auth.png"
+          src="/assets/signin.png"
           alt="Kid in Aso-Oke"
           layout="fill"
-          objectFit="contain"
-          className="p-12"
+          objectFit="cover"
         />
       </div>
 
       {/* Right side form */}
-      <div className="flex flex-col justify-center px-8 md:px-20">
+      <div className="flex flex-col justify-center p-8 md:p-20 md:w-7/12">
         {/* Logo */}
         <div className="flex justify-center mb-8">
           <Image src="/assets/logo.svg" alt="Logo" width={100} height={50} />
@@ -101,7 +100,7 @@ export default function SignInPage() {
                 height={24}
               />
             }
-            className="lg:!w-[48%] mr-7"
+            className="lg:!w-[48%] !w-full mr-4"
           >
             Apple
           </Button>
@@ -117,7 +116,7 @@ export default function SignInPage() {
                 height={24}
               />
             }
-            className="lg:!w-[48%]"
+            className="lg:!w-[48%] !w-full"
           >
             Google
           </Button>
